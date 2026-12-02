@@ -1,0 +1,44 @@
+
+# Core
+numpy
+pandas
+scikit-learn
+tqdm
+
+# Deep Learning
+torch
+sentence-transformers
+transformers
+datasets
+accelerate
+
+# Translation
+deep-translator
+
+# Vector Search
+faiss-cpu
+
+# Information Retrieval
+rank-bm25
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# Configuration
+python-dotenv
+
+# Evaluation and visualization
+matplotlib
+seaborn
+plotly
+
+# Notebooks
+jupyter
+ipykernel
+
+# Testing
+pytest
+httpx

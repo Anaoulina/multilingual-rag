@@ -1,0 +1,47 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (keep folders in Git)
+data/raw/*
+!data/raw/.gitkeep
+data/translated/*
+!data/translated/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models (keep folders in Git)
+models/*
+!models/.gitkeep
+
+# Results (keep folders in Git)
+results/*
+!results/.gitkeep
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
